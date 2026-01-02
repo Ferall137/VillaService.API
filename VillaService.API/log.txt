@@ -1,0 +1,7 @@
+31.12.2025 19:54:13 [INFO] Попытка создать виллу: string
+31.12.2025 19:54:13 [ERROR] Ошибка: Villa string уже существует
+31.12.2025 23:21:32 [ERROR] Invalid object name 'Users'.
+31.12.2025 23:22:15 [ERROR] Invalid object name 'Users'.
+31.12.2025 23:22:17 [ERROR] Invalid object name 'Users'.
+31.12.2025 23:22:19 [ERROR] Invalid object name 'Users'.
+31.12.2025 23:22:21 [ERROR] Invalid object name 'Users'.
