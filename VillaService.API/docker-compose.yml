@@ -1,0 +1,35 @@
+version: '3.9'
+
+services:
+  db:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: villa_db
+    environment:
+      SA_PASSWORD: "MyStrongPass!123"
+      ACCEPT_EULA: "Y"
+    ports:
+      - "1433:1433"
+    volumes:
+      - villa_db_data:/var/opt/mssql
+      - ./init.sql:/docker-entrypoint-initdb.d/init.sql
+
+  api:
+    build: .
+    container_name: villa_api
+    ports:
+      - "5000:5000"
+    environment:
+      DOTNET_ENVIRONMENT: Development
+      ConnectionStrings__DefaultConnection: "Server=db;Database=Villa;User Id=sa;Password=MyStrongPass!123;TrustServerCertificate=True;"
+      JwtSettings__Key: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiYWRtaW4iOnRydWUsImlhdCI6MTUxNjIzOTAyMn0.KMUFsIDTnFmyG3nMiGM6H9FNFUROf3wh7SmqJp-QV30"
+      JwtSettings__Issuer: "VillaAPI"
+      JwtSettings__Audience: "VillaAPIClient"
+      JwtSettings__DurationInMinutes: "60"
+      ASPNETCORE_URLS: "http://+:5000"
+    depends_on:
+      - db
+    restart: always
+
+volumes:
+  villa_db_data:
+

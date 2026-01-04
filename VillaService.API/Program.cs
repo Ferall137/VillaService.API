@@ -6,10 +6,12 @@ using System.Text;
 using VillaService.API.Data;
 using VillaService.API.Logging;
 using VillaService.API.Middleware;
+using VillaService.API.Mapping;
 
 var builder = WebApplication.CreateBuilder(args);
 
-var config = builder.Configuration;
+var config = builder.Configuration; 
+
 
 //Настройка JWT
 builder.Services.AddAuthentication(options =>
@@ -42,13 +44,19 @@ builder.Services.AddAuthorization();
 //Добавление DbContext
 builder.Services.AddDbContext<ApplicationDbContext>(options =>
 {
-    options.UseSqlServer(config.GetConnectionString("DefaultConnection"));
+    options.UseSqlServer(
+        config.GetConnectionString("DefaultConnection"),
+        sqlOptions => sqlOptions.EnableRetryOnFailure(5, TimeSpan.FromSeconds(10), null)
+    );
 });
 
 
 builder.Services.AddControllers()
     .AddNewtonsoftJson()
     .AddXmlDataContractSerializerFormatters();
+
+builder.Services.AddAutoMapper(typeof(MappingConfig).Assembly);
+
 
 //Swagger с поддержкой JWT
 builder.Services.AddEndpointsApiExplorer();
@@ -86,15 +94,17 @@ builder.Services.AddSingleton<ILogging, Logging>();
 
 var app = builder.Build();
 
-if (app.Environment.IsDevelopment())
+app.UseSwagger();
+app.UseSwaggerUI(c =>
 {
-    app.UseSwagger();
-    app.UseSwaggerUI();
-}
+    c.SwaggerEndpoint("/swagger/v1/swagger.json", "VillaAPI v1");
+});
+
+app.Urls.Add("http://0.0.0.0:5000");
 
 app.UseMiddleware<ExceptionMiddleware>();
 
-app.UseHttpsRedirection();
+//app.UseHttpsRedirection(); при докере отключен
 
 app.UseAuthentication();
 app.UseAuthorization();

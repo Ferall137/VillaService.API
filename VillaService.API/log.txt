@@ -5,3 +5,44 @@
 31.12.2025 23:22:17 [ERROR] Invalid object name 'Users'.
 31.12.2025 23:22:19 [ERROR] Invalid object name 'Users'.
 31.12.2025 23:22:21 [ERROR] Invalid object name 'Users'.
+02.01.2026 21:41:17 [ERROR] The type initializer for 'System.IdentityModel.Tokens.Jwt.JsonExtensions' threw an exception.
+02.01.2026 21:43:43 [ERROR] The type initializer for 'System.IdentityModel.Tokens.Jwt.JsonExtensions' threw an exception.
+02.01.2026 21:43:54 [ERROR] Unable to resolve service for type 'AutoMapper.IMapper' while attempting to activate 'VillaService.API.Controllers.VillaAPIController'.
+02.01.2026 21:44:53 [ERROR] The type initializer for 'System.IdentityModel.Tokens.Jwt.JsonExtensions' threw an exception.
+02.01.2026 21:46:24 [ERROR] The type initializer for 'System.IdentityModel.Tokens.Jwt.JsonExtensions' threw an exception.
+02.01.2026 21:47:28 [ERROR] The type initializer for 'System.IdentityModel.Tokens.Jwt.JsonExtensions' threw an exception.
+02.01.2026 21:48:02 [ERROR] The type initializer for 'System.IdentityModel.Tokens.Jwt.JsonExtensions' threw an exception.
+02.01.2026 21:48:06 [ERROR] The type initializer for 'System.IdentityModel.Tokens.Jwt.JsonExtensions' threw an exception.
+02.01.2026 21:53:20 [ERROR] The type initializer for 'System.IdentityModel.Tokens.Jwt.JsonExtensions' threw an exception.
+02.01.2026 21:56:00 [ERROR] The type initializer for 'System.IdentityModel.Tokens.Jwt.JsonExtensions' threw an exception.
+02.01.2026 21:59:31 [ERROR] The type initializer for 'System.IdentityModel.Tokens.Jwt.JsonExtensions' threw an exception.
+02.01.2026 22:10:46 [ERROR] The type initializer for 'System.IdentityModel.Tokens.Jwt.JsonExtensions' threw an exception.
+02.01.2026 22:16:33 [ERROR] The type initializer for 'System.IdentityModel.Tokens.Jwt.JsonExtensions' threw an exception.
+02.01.2026 22:24:42 [ERROR] The type initializer for 'System.IdentityModel.Tokens.Jwt.JsonExtensions' threw an exception.
+02.01.2026 22:29:51 [ERROR] The type initializer for 'System.IdentityModel.Tokens.Jwt.JsonExtensions' threw an exception.
+02.01.2026 22:33:27 [ERROR] The type initializer for 'System.IdentityModel.Tokens.Jwt.JsonExtensions' threw an exception.
+02.01.2026 22:38:44 [ERROR] The type initializer for 'System.IdentityModel.Tokens.Jwt.JsonExtensions' threw an exception.
+02.01.2026 22:40:05 [ERROR] The type initializer for 'System.IdentityModel.Tokens.Jwt.JsonExtensions' threw an exception.
+02.01.2026 22:40:07 [ERROR] The type initializer for 'System.IdentityModel.Tokens.Jwt.JsonExtensions' threw an exception.
+02.01.2026 22:40:11 [ERROR] The type initializer for 'System.IdentityModel.Tokens.Jwt.JsonExtensions' threw an exception.
+02.01.2026 22:40:13 [ERROR] The type initializer for 'System.IdentityModel.Tokens.Jwt.JsonExtensions' threw an exception.
+02.01.2026 22:40:16 [ERROR] The type initializer for 'System.IdentityModel.Tokens.Jwt.JsonExtensions' threw an exception.
+02.01.2026 22:44:40 [ERROR] Unable to resolve service for type 'AutoMapper.IMapper' while attempting to activate 'VillaService.API.Controllers.VillaAPIController'.
+02.01.2026 22:47:41 [ERROR] Method not found: 'Void AutoMapper.MapperConfiguration..ctor(AutoMapper.MapperConfigurationExpression)'.
+02.01.2026 22:50:33 [ERROR] Method not found: 'Void AutoMapper.MapperConfiguration..ctor(AutoMapper.MapperConfigurationExpression)'.
+03.01.2026 23:50:44 [ERROR] Method not found: 'Void AutoMapper.MapperConfiguration..ctor(AutoMapper.MapperConfigurationExpression)'.
+04.01.2026 0:03:39 [INFO] Запрос виллы с Id = 3
+04.01.2026 0:03:39 [INFO] Villa с Id = 3 успешно получена
+04.01.2026 0:11:45 [INFO] Попытка создать виллу: string
+04.01.2026 0:11:45 [ERROR] Ошибка: Villa string уже существует
+04.01.2026 0:12:13 [INFO] Попытка создать виллу: fsddsfdfsdf
+04.01.2026 0:12:13 [INFO] Villa fsddsfdfsdf успешно создана с Id = 7
+04.01.2026 0:12:43 [INFO] Запрос виллы с Id = 7
+04.01.2026 0:12:43 [INFO] Villa с Id = 7 успешно получена
+04.01.2026 0:12:51 [INFO] Попытка удалить виллу Id = 7
+04.01.2026 0:12:51 [INFO] Villa Id = 7 успешно удалена
+04.01.2026 0:13:27 [INFO] Попытка обновить виллу Id = 3
+04.01.2026 0:13:49 [INFO] Попытка обновить виллу Id = 3
+04.01.2026 0:13:56 [INFO] Попытка обновить виллу Id = 3
+04.01.2026 0:14:14 [INFO] Попытка обновить виллу Id = 4
+04.01.2026 0:14:14 [INFO] Villa Id = 4 успешно обновлена
